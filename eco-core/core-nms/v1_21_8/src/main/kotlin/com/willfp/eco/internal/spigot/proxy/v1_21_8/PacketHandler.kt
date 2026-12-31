@@ -11,6 +11,7 @@ import com.willfp.eco.internal.spigot.proxy.v1_21_8.packet.NewItemsPacketSetCrea
 import com.willfp.eco.internal.spigot.proxy.v1_21_8.packet.NewItemsPacketWindowItems
 import com.willfp.eco.internal.spigot.proxy.v1_21_8.packet.PacketContainerClick
 import com.willfp.eco.internal.spigot.proxy.v1_21_8.packet.PacketSetCursorItem
+import com.willfp.eco.internal.spigot.proxy.v1_21_8.packet.PacketSetPlayerInventory
 import net.minecraft.network.protocol.Packet
 import org.bukkit.craftbukkit.entity.CraftPlayer
 import org.bukkit.entity.Player
@@ -40,6 +41,7 @@ class PacketHandler : PacketHandlerProxy {
             NewItemsPacketOpenWindowMerchant,
             NewItemsPacketSetCreativeSlot,
             PacketSetSlot,
+            PacketSetPlayerInventory,
             NewItemsPacketWindowItems(plugin),
             PacketContainerClick,
             PacketSetCursorItem
